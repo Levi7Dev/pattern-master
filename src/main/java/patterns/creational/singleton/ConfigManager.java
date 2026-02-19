@@ -1,15 +1,15 @@
 package patterns.creational.singleton;
 
-
 import java.util.HashMap;
 import java.util.Map;
 
 public class ConfigManager {
 
     private static volatile ConfigManager INSTANCE;
-    private Map<String, String> config = new HashMap<>();
+    private Map<String, String> config;
 
     private ConfigManager(){
+        config = new HashMap<>();
     }
 
     public static ConfigManager getInstance() {
