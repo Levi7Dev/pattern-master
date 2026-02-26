@@ -2,6 +2,7 @@ package patterns.behavioral.template;
 
 public abstract class DataExport {
 
+    // final修饰是模板方法的核心，相当于定义好了骨架，子类不允许再修改了
     public final void export() {
         checkPermission();
         queryData();
