@@ -6,7 +6,7 @@ import java.util.List;
 
 public class UserService {
 
-    private List<Observer> observers = new ArrayList<>();
+    private final List<Observer> observers = new ArrayList<>();
 
     public void register(User user) {
         System.out.println("用户注册");
